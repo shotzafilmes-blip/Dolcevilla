@@ -1,6 +1,5 @@
 node_modules
 .next
 .vercel
-.runtime
 .env*
 *.log
